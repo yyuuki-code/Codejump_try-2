@@ -1,0 +1,366 @@
+@charset "utf-8";
+
+/* common */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ddd;
+  padding-bottom: 8px;
+}
+
+img {
+  vertical-align: bottom;
+}
+
+h1 {
+  font-size: 0;
+}
+
+h2 {
+  font-weight: normal;
+}
+
+h3 {
+  font-weight: normal;
+}
+
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.status {
+  background-color: black;
+  color: white;
+  padding: 0 8px;
+}
+
+.title {
+  font-size: 48px;
+  letter-spacing: 0.3em;
+  margin-bottom: 8px;
+}
+
+.title-sub {
+  font-size: 16px;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.title-sub::after {
+  content: "";
+  display: block;
+  width: 48px;
+  /* 線の長さ */
+  height: 1px;
+  /* 線の太さ */
+  background-color: #000;
+  margin-top: 16px;
+  /* 文字と線の間隔 */
+}
+
+
+/* header */
+
+header {
+  height: 80px;
+  margin: 16px 16px 0;
+
+  @media(width >=1000px) {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+  }
+
+  img {
+    width: 100px;
+    height: 25px;
+
+    @media(width >=1000px) {
+      width: 200px;
+      height: 60px;
+    }
+  }
+
+  ul {
+    margin: 24px 0 0 32px;
+    display: flex;
+    gap: 54px;
+    font-size: 16px;
+    width: 400px;
+  }
+
+  a {
+    color: #000;
+  }
+
+  .header-2 {
+    flex: 1;
+    width: 200px;
+  }
+
+  .header-4 {
+    display: none;
+    width: 100px;
+    height: 80px;
+
+    @media(width >=1000px) {
+      display: flex;
+      background: black;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h2 {
+      color: white;
+      font-size: 14px;
+    }
+  }
+}
+
+
+/* mainvisual */
+
+.mainvisual {
+  text-align: center;
+  margin: 0 8px 0;
+}
+
+.mainvisual img {
+  width: 100%;
+  height: calc(100vh - 80px);
+  object-fit: cover;
+}
+
+/* news */
+
+.news {
+  margin: 84px 0 16px 16px;
+
+
+  h3 {
+    font-size: 16px;
+    margin-bottom: 24px;
+    position: relative;
+  }
+
+  h3::after {
+    content: "";
+    display: block;
+    width: 48px;
+    /* 線の長さ */
+    height: 1px;
+    /* 線の太さ */
+    background-color: #000;
+    margin-top: 16px;
+    /* 文字と線の間隔 */
+  }
+
+  time {
+    margin: 32px 16px 0 0;
+    display: inline-block;
+  }
+
+  p {
+    margin-top: 12px;
+  }
+
+}
+
+.news_container {
+  margin: 32px 16px 0 48px;
+
+  @media(width >=1000px) {
+    display: flex;
+    gap: calc((100% - 800px)/3);
+    justify-content: center;
+
+  }
+}
+
+.news-2 {
+  @media(width >=1000px) {
+    border-left: 1px solid black;
+    padding: 0 0 0 16px;
+  }
+}
+
+.news-3 {
+  @media(width >=1000px) {
+    border-left: 1px solid black;
+    padding: 0 0 0 16px;
+  }
+
+}
+
+
+/* about */
+
+.about {
+  margin: 10rem 0 0 16px;
+
+  @media(width >=1000px) {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+  }
+
+  img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+
+  }
+
+  h2 {
+    margin-top: 32px;
+
+    @media(width >=1000px) {
+      padding-top: 100px;
+    }
+  }
+
+  p {
+    margin-top: 32px;
+  }
+
+}
+
+
+/* business */
+
+.business {
+  margin: 100px 0 0 32px;
+}
+
+.business_content {
+  text-align: center;
+
+  @media(width >=1000px) {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 0 80px
+  }
+
+  p {
+    margin-top: 40px;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  p::before {
+    content: "－";
+    font-weight: lighter;
+    display: inline-block;
+    margin-right: 0.7rem;
+  }
+
+  img {
+    width: 100%;
+    margin-top: 16px;
+  }
+}
+
+.content_left {
+  @media(width >=1000px) {
+    margin: 80px 0 0;
+  }
+
+}
+
+
+
+/* companey */
+
+.company_layout {
+  position: relative;
+}
+
+.company {
+  margin: 80px 32px 0 4px;
+  padding: 60px 0 0 32px;
+  background: white;
+
+  img {
+    margin-top: 32px;
+    height: 500px;
+  }
+
+  @media(width >=1000px) {
+   width: calc(100% - 300px);
+  }
+  
+}
+
+.content {
+  margin: 32px 0 0 32px;
+}
+
+.detail {
+  margin: 16px 0 0 64px;
+}
+
+
+.companey_img {
+  margin: 16px 16px 0 16px;
+  text-align: center;
+
+  @media(width >=1000px) {
+    position: absolute;
+    top: 60px;
+    left: 45%
+  }
+
+}
+
+.companey_img img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+
+
+
+/* footer */
+
+footer {
+  margin: 0 16px 0 8px;
+  padding: 0 16px;
+  background: white;
+
+
+  img {
+    width: 100px;
+    height: 25px;
+    margin: 56px 0 0;
+  }
+
+  p {
+    margin: 24px 0 0;
+  }
+
+  small {
+    font-size: 12px;
+    margin: 40px 0 32px;
+    display: inline-block;
+  }
+
+  .footer_container {
+    @media(width >=1000px) {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+
+}
